@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Task Manager</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1><i class="fa-solid fa-list-check"></i> Smart Task Manager</h1>
+        <p>Organize your work and boost productivity</p>
+    </header>
+
+    <div class="task-form">
+        <input type="text" id="taskInput" placeholder="Enter Task">
+        <input type="datetime-local" id="taskDate">
+        <button onclick="addTask()">
+            <i class="fa-solid fa-plus"></i> Add Task
+        </button>
+    </div>
+
+    <div class="controls">
+        <input type="text" id="searchTask" placeholder="Search Tasks...">
+        <select id="filterTasks" onchange="renderTasks()">
+            <option value="all">All Tasks</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+    </div>
+
+    <div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
